@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instructor kit</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <p class="eyebrow">For the instructor</p>
+  <h1>Instructor kit</h1>
+  <p class="lede">Everything needed to run this module: a 30-minute lecture with a live demonstration, a quiz, an agentic assignment with a worked solution, a tutor prompt, and ideas for making the session memorable.</p>
+
+  <h2>Materials</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Item</th><th>What it is</th><th>Where</th></tr>
+    <tr><td><strong>Slide deck</strong></td><td>17 slides for a 30-minute lecture, with speaker notes, timings, the demo and references.</td><td><a href="downloads/agile-ai-pm-lecture.pptx">agile-ai-pm-lecture.pptx</a></td></tr>
+    <tr><td><strong>Demo guide</strong></td><td>Run of show, prompts, fallbacks and the worked solution for the 10-minute demo.</td><td><a href="demo.html">Demo page</a> and <a href="https://github.com/acatlin/pm_agile/blob/main/instructor/demo-guide.md">demo-guide.md</a></td></tr>
+    <tr><td><strong>Quiz</strong></td><td>25 multiple-choice questions on a 17-minute pre-class viewing and reading, with answer key and explanations.</td><td><a href="https://github.com/acatlin/pm_agile/raw/main/instructor/agile-quiz-25-questions.docx">agile-quiz-25-questions.docx</a></td></tr>
+    <tr><td><strong>Assignment</strong></td><td>Student instructions and starter kit.</td><td><a href="assignment.html">Assignment page</a>, <a href="downloads/agile-assignment-starter.zip">starter zip</a></td></tr>
+    <tr><td><strong>Assignment solution</strong></td><td>What the customer is hiding, an exemplar run of all three sprints, a reference agent with eval cases, and grading notes.</td><td><a href="https://github.com/acatlin/pm_agile/blob/main/instructor/assignment-solution.md">assignment-solution.md</a></td></tr>
+    <tr><td><strong>AI tutor prompt</strong></td><td>A coaching prompt built around a provided case.</td><td><a href="tutor.html">AI tutor page</a></td></tr>
+  </table>
+  </div>
+  <div class="note orange">
+    <span class="label">About the solutions</span>
+    <p>The quiz key and assignment solution sit in the <code>instructor</code> folder of the repository. They are not linked from the student pages, but the repository is public, so a determined student can find them. If that matters, move that folder to a private location before the course starts.</p>
+  </div>
+
+  <h2>Pre-class work for students (about 30 minutes)</h2>
+  <ol>
+    <li>Read the <a href="https://agilemanifesto.org/">Agile Manifesto</a> (1 minute).</li>
+    <li>Watch <a href="https://www.youtube.com/watch?v=502ILHjX9EE">Agile Product Ownership in a Nutshell</a> by Henrik Kniberg (16 minutes). The quiz is drawn from these two.</li>
+    <li>Read <a href="basics.html">Agile basics</a> (10 minutes).</li>
+  </ol>
+  <p>The quiz works as a readiness check at the start of class or as a take-home. Questions 1 to 4 cover the Manifesto and 5 to 25 follow the video in order.</p>
+
+  <h2>The 30-minute lecture</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th style="width:90px">Minutes</th><th>Segment</th><th>Slides</th><th>Purpose</th></tr>
+    <tr><td>0 to 3</td><td>Hook: ten weeks, wrong target</td><td>1 to 2</td><td>Make the cost of late feedback personal.</td></tr>
+    <tr><td>3 to 8</td><td>Waterfall, the Manifesto, the loop, the vocabulary</td><td>3 to 6</td><td>Just enough concepts to follow the demo.</td></tr>
+    <tr><td>8 to 18</td><td><strong>Live demo: two sprints in ten minutes</strong></td><td>7 to 9</td><td>Students experience a plan changing on contact with working software.</td></tr>
+    <tr><td>18 to 21</td><td>Where agile fits: the product learning loop</td><td>10</td><td>Agile is the delivery third of a customer-focused cycle.</td></tr>
+    <tr><td>21 to 24</td><td>Agile for AI products: evals as acceptance tests</td><td>11 to 12</td><td>Translate the ideas to probabilistic systems.</td></tr>
+    <tr><td>24 to 28</td><td>The agentic debate</td><td>13 to 15</td><td>Both cases, then a synthesis. One show of hands.</td></tr>
+    <tr><td>28 to 30</td><td>Assignment and close</td><td>16 to 17</td><td>What they will do and why.</td></tr>
+  </table>
+  </div>
+  <p>If you are short of time, cut slide 6 (vocabulary) to a glance and take one debrief question, not three. Do not cut the demo.</p>
+
+  <h2>Ideas for making it a transformative session</h2>
+
+  <h3>Before class</h3>
+  <ul>
+    <li><strong>Collect a failure story.</strong> Ask each student to post two sentences about a project (course, internship or job) where a lot of work went into the wrong thing. Open the lecture with three of them, anonymised. The topic becomes theirs.</li>
+    <li><strong>Prediction poll.</strong> Ask: "When agents write most code, will agile matter more, less, or the same?" Record the split. Ask again after the assignment and show the shift.</li>
+  </ul>
+
+  <h3>During class</h3>
+  <ul>
+    <li><strong>Make the class the customer</strong> in the demo, and reorder the backlog on screen at their request. Being listened to by a product team is the experience agile is meant to create.</li>
+    <li><strong>Run the Manifesto backwards.</strong> Show the four right-hand items (processes, documentation, contracts, plans) and ask where students have seen each one win when it should not have.</li>
+    <li><strong>Pass the Pennies</strong> (10 minutes, needs 20 coins). The fastest way to feel why small batches finish sooner. Instructions are linked on the <a href="resources.html">Resources</a> page.</li>
+    <li><strong>The 60-second story rewrite.</strong> Put "Build a churn model" on screen. Pairs rewrite it as a user story with one acceptance criterion. Take three and improve them aloud.</li>
+    <li><strong>Structured debate.</strong> Split the room on "Agile is obsolete when agents write the code." Assign sides by seat, not preference. Four minutes to prepare from the <a href="agentic.html">Agentic debate</a> page, two minutes each, then everyone states the strongest point they heard from the other side.</li>
+  </ul>
+
+  <h3>After class</h3>
+  <ul>
+    <li><strong>Swap customers.</strong> In the following session, pair students to play customer for each other's assignment product for five minutes. A human customer is less predictable than the simulated one, and students compare the two.</li>
+    <li><strong>Public sprint reviews.</strong> Have three volunteers show their sprint 2 review live. The class votes on what they would put at the top of each backlog.</li>
+    <li><strong>A retrospective on the course itself.</strong> Run a five-minute "keep, drop, try" on your own class and change one thing the next week because of it. Students see the practice applied to something they care about.</li>
+    <li><strong>Bring a practitioner.</strong> Fifteen minutes with a product manager who ships AI features. Give students one question to ask: "Tell us about the last time a customer changed your plan."</li>
+    <li><strong>Carry it into the capstone.</strong> Require a backlog, a sprint review with a real stakeholder every two weeks, and an eval set with a release threshold in every capstone project. One lecture introduces agile; using it for a term makes it a habit.</li>
+    <li><strong>Write a class manifesto.</strong> As a closing exercise, students draft four "we value X over Y" statements for building AI products with agents. Compare with the <a href="https://caseywest.com/the-agentic-manifesto/">Agentic Manifesto</a> and with Martin Fowler's view that it is too early to write one.</li>
+  </ul>
+
+  <h2>Discussion questions</h2>
+  <ol>
+    <li>Think of a data science project that failed or disappointed. At what point could a working, partial result have been shown to a user? What would it have revealed?</li>
+    <li>The Manifesto values "working software over comprehensive documentation". When an agent builds from a written specification, is the specification documentation, or is it the software?</li>
+    <li>What is the equivalent of "working software" for a model that is 85% accurate?</li>
+    <li>If building costs almost nothing, should you still talk to customers before building? When is it better to build three versions and show all of them?</li>
+    <li>Agents can produce more than people can review. Which agile idea addresses that, and how?</li>
+    <li>Which role is harder to replace with an agent: the developer or the product owner? Why?</li>
+  </ol>
+
+  <h2>Common misconceptions to listen for</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Students say</th><th>A useful reply</th></tr>
+    <tr><td>"Agile means no planning."</td><td>Agile teams plan constantly, in small amounts, and revise. The Manifesto values responding to change <em>over</em> following a plan; it does not reject plans.</td></tr>
+    <tr><td>"Agile means no documentation."</td><td>It means documentation is not the measure of progress. With agents, clear written intent is more useful than ever.</td></tr>
+    <tr><td>"Agile is Scrum."</td><td>Scrum is one method. A team can follow every Scrum event and never learn from a customer.</td></tr>
+    <tr><td>"An MVP is a rough first version."</td><td>It is the cheapest thing that tests your riskiest assumption. Sometimes it is not software.</td></tr>
+    <tr><td>"Agents make the process irrelevant."</td><td>They make building cheap. Deciding and checking are still expensive, and those are what the process is for.</td></tr>
+  </table>
+  </div>
+
+  <div class="pager"><a href="tutor.html">&larr; AI tutor</a><a href="index.html">Start &rarr;</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agile for AI products</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <p class="eyebrow">Page 4 of 6 &middot; 8 minute read</p>
+  <h1>Agile for AI products</h1>
+  <p class="lede">Agile was written for software whose behaviour you can specify. AI products behave probabilistically: the same input can produce different outputs, and nobody knows in advance how good the system can get. That makes short feedback loops more necessary, and it changes what a "requirement", a "test" and "done" look like.</p>
+
+  <h2>What is different about an AI product</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Ordinary software</th><th>AI product or agent</th><th>What it means for the product manager</th></tr>
+    <tr><td>Same input, same output</td><td>Outputs vary from run to run</td><td>You cannot test once and tick a box. You measure rates across many cases.</td></tr>
+    <tr><td>A feature works or it does not</td><td>It works on some inputs and fails on others</td><td>You must decide how much error is tolerable, and which errors are unacceptable.</td></tr>
+    <tr><td>Effort is roughly predictable</td><td>Nobody knows whether the next improvement takes a day or a quarter</td><td>Fixed-scope promises are fragile. Plan around experiments and what they teach.</td></tr>
+    <tr><td>The spec says what it does</td><td>You discover what it can do by trying</td><td>Prototype early. Read real outputs. Let capability findings reshape the backlog.</td></tr>
+    <tr><td>Bugs are fixed in code</td><td>Failures are fixed in prompts, data, tools, or by narrowing scope</td><td>"Cut scope" and "add a human check" are real engineering options.</td></tr>
+  </table>
+  </div>
+  <p>Marty Cagan and Marily Nika put the core point simply: "Generative AI, by its nature, is probabilistic, not deterministic," and so AI products carry more risk on every dimension a product manager owns: whether customers value it, can use it, whether it can be built, and whether the business can stand behind it (<a href="https://www.svpg.com/ai-product-management/">SVPG, 2024</a>).</p>
+
+  <h2>Translating agile into AI product work</h2>
+  <p>The ideas carry over. The artifacts change.</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Agile idea</th><th>In an AI product</th></tr>
+    <tr><td><strong>User story</strong><br>"As a student, I want to know the drop deadline so that I don't miss it."</td><td>The story plus a handful of <strong>eval cases</strong>: real questions, each with a description of an acceptable answer.</td></tr>
+    <tr><td><strong>Acceptance criteria</strong></td><td>A <strong>threshold on the eval set</strong>, split by category and by harm. "Every deadline case passes; no invented dates."</td></tr>
+    <tr><td><strong>Definition of done</strong></td><td>Evals pass at the agreed thresholds <em>and</em> someone has read a sample of real transcripts.</td></tr>
+    <tr><td><strong>Working software as the measure of progress</strong></td><td>A working agent on real inputs, with its eval numbers. Not a slide, and not one impressive demo.</td></tr>
+    <tr><td><strong>Sprint review</strong></td><td>Show the customer real transcripts, including failures. Do <strong>error analysis</strong> together: what kinds of mistakes, how often, how harmful.</td></tr>
+    <tr><td><strong>Backlog</strong></td><td>A mix of stories and <strong>experiments</strong> ("try retrieval on the policy file; does deadline accuracy rise?"). Ordered by what you most need to learn.</td></tr>
+    <tr><td><strong>Minimum viable product</strong></td><td>A narrow task with low autonomy and a human able to override. Widen scope and autonomy as the evidence comes in.</td></tr>
+    <tr><td><strong>Retrospective</strong></td><td>The same, plus one question: which failures did our evals miss, and what case do we add so they never slip through again?</td></tr>
+  </table>
+  </div>
+
+  <h2>Evals are the acceptance tests</h2>
+  <p>An <strong>eval</strong> is a repeatable check of the system's behaviour on a set of realistic inputs. For a product manager, the eval set is the most precise statement of what the product is supposed to do.</p>
+  <ul>
+    <li>Hamel Husain argues that AI products mostly fail because teams have no evaluation system, and that evals are what make fast iteration possible at all. His instruction to teams: "You must remove all friction from the process of looking at data" (<a href="https://hamel.dev/blog/posts/evals/">Your AI Product Needs Evals</a>).</li>
+    <li>In his field guide he reports that "error analysis consistently reveals the highest-ROI improvements," and that roadmaps for AI products should count experiments run and lessons learned, not features shipped (<a href="https://hamel.dev/blog/posts/field-guide/">A Field Guide to Rapidly Improving AI Products</a>).</li>
+    <li>Anthropic's engineering team describes eval-driven development: "build evals to define planned capabilities before agents can fulfill them." They suggest starting with 20 to 50 tasks drawn from real failures, and they repeat one piece of advice: read the transcripts (<a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</a>).</li>
+  </ul>
+  <div class="note green">
+    <span class="label">The connection to agile</span>
+    <p>Test-driven development says: write the test, then the code. Eval-driven development says: write the cases, then build the agent. Both turn a vague requirement into something you can check within minutes, which is what a short feedback loop needs.</p>
+  </div>
+
+  <h2>Earn autonomy in increments</h2>
+  <p>Aishwarya Reganti and Kiriti Badam propose a lifecycle for AI products that is recognisably agile. Start with a narrow capability and little autonomy, ship it with a human able to override, watch live behaviour, fix the error patterns you find, and only then widen what the agent may do. In their words, "agency is earned over time, not granted all at once" (<a href="https://www.lennysnewsletter.com/p/why-your-ai-product-needs-a-different">Lenny's Newsletter, 2025</a>).</p>
+  <p>Anthropic's guidance on building agents points the same direction: find "the simplest solution possible, and only increasing complexity when needed" (<a href="https://www.anthropic.com/engineering/building-effective-agents">Building effective agents</a>). Chip Huyen lists the opposite habits among the common pitfalls: starting too complex and trusting early demos. "It's easy to build a demo, but hard to build a product" (<a href="https://huyenchip.com/2025/01/16/ai-engineering-pitfalls.html">Common pitfalls</a>).</p>
+
+  <h2>Where standard Scrum fits badly</h2>
+  <p>Data scientists have long found fixed two-week sprints awkward. Exploratory work does not finish on schedule, and it is hard to say when an analysis is "done". The Data Science PM site summarises the complaint: "The time required to implement a solution for most data science problems is ambiguous" (<a href="https://www.datascience-pm.com/scrum/">Scrum for Data Science</a>).</p>
+  <p>One response is <a href="https://www.datascience-pm.com/data-driven-scrum/">Data Driven Scrum</a>, which keeps the backlog and the reviews but lets each iteration be one experiment (create something, observe it, analyse the result) that ends when the experiment ends. The lesson for this course: keep the feedback loop, and be willing to change the calendar around it.</p>
+
+  <h2>A worked example</h2>
+  <p>The <a href="demo.html">class demo</a> and the <a href="assignment.html">assignment</a> both use a Registration Advisor agent. Here is one backlog item written the AI-product way.</p>
+  <div class="card">
+    <p><strong>Story.</strong> As a student, I want to ask when a registration deadline falls, so that I do not miss it.</p>
+    <p><strong>Eval cases.</strong> Ten deadline questions in the messy wording students use, including one about a half-semester course and one about a term that is not in the data.</p>
+    <p><strong>Acceptance threshold.</strong> Ten of ten correct. Zero invented dates. Every answer names the policy line it came from. When the data has no answer, the agent says so and gives the Registrar's contact.</p>
+    <p><strong>Why so strict.</strong> A wrong deadline can cost a student a term's tuition. A declined question costs one email.</p>
+  </div>
+  <p>Notice what the threshold does. It encodes a product decision (wrong is worse than silent) that no amount of engineering could have made for you.</p>
+
+  <div class="note">
+    <span class="label">Check your understanding</span>
+    <p>An agent passes 92% of its eval cases. Name three things you would want to know before deciding to release it. (Suggested answers: which categories the failures fall in; how harmful each kind of failure is; whether the cases resemble what real users ask.)</p>
+  </div>
+
+  <div class="pager"><a href="product-loop.html">&larr; Product loop</a><a href="agentic.html">Agentic debate &rarr;</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

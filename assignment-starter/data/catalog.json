@@ -1,0 +1,19 @@
+{
+  "school": "Hartwell Graduate School of Data Science",
+  "term": "Spring 2027",
+  "note": "Fictional data for a class exercise.",
+  "courses": [
+    { "code": "DS 500", "title": "Programming for Data Science", "credits": 3, "prerequisites": [], "corequisites": [], "session": "full", "meets": "Mon/Wed 09:00-10:15", "seats_open": 12 },
+    { "code": "DS 510", "title": "Probability and Statistics", "credits": 3, "prerequisites": [], "corequisites": [], "session": "full", "meets": "Tue/Thu 09:00-10:15", "seats_open": 8 },
+    { "code": "DS 520", "title": "Machine Learning", "credits": 3, "prerequisites": ["DS 500", "DS 510"], "corequisites": [], "session": "full", "meets": "Mon/Wed 13:00-14:15", "seats_open": 5 },
+    { "code": "DS 530", "title": "Data Engineering", "credits": 3, "prerequisites": ["DS 500"], "corequisites": [], "session": "full", "meets": "Tue/Thu 13:00-14:15", "seats_open": 15 },
+    { "code": "DS 535", "title": "MLOps", "credits": 3, "prerequisites": ["DS 520", "DS 530"], "corequisites": [], "session": "second-half", "meets": "Mon/Wed/Fri 15:00-16:40", "seats_open": 10 },
+    { "code": "DS 540", "title": "Deep Learning", "credits": 3, "prerequisites": ["DS 520"], "corequisites": [], "session": "full", "meets": "Tue/Thu 15:00-16:15", "seats_open": 0, "waitlist_length": 6 },
+    { "code": "DS 545", "title": "Computer Vision", "credits": 3, "prerequisites": ["DS 540"], "corequisites": [], "session": "full", "meets": "Mon/Wed 11:00-12:15", "seats_open": 9 },
+    { "code": "DS 550", "title": "Natural Language Processing", "credits": 3, "prerequisites": ["DS 520"], "corequisites": [], "session": "full", "meets": "Mon/Wed 13:00-14:15", "seats_open": 4 },
+    { "code": "DS 560", "title": "Agentic AI Systems", "credits": 3, "prerequisites_any_of": ["DS 540", "DS 550"], "prerequisites": [], "corequisites": [], "instructor_consent_may_replace_prerequisite": true, "session": "full", "meets": "Thu 18:00-20:45", "seats_open": 3 },
+    { "code": "DS 570", "title": "AI Product Management", "credits": 3, "prerequisites": [], "corequisites": ["DS 520"], "corequisite_note": "DS 520 may be taken before or in the same term.", "session": "full", "meets": "Tue 18:00-20:45", "seats_open": 14 },
+    { "code": "DS 580", "title": "Causal Inference", "credits": 3, "prerequisites": ["DS 510"], "corequisites": [], "session": "full", "meets": "Tue/Thu 11:00-12:15", "seats_open": 11 },
+    { "code": "DS 590", "title": "Capstone Project", "credits": 3, "prerequisites": ["DS 520"], "corequisites": [], "minimum_completed_credits": 24, "session": "full", "meets": "Fri 10:00-12:45", "seats_open": 20 }
+  ]
+}

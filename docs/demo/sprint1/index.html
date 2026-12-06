@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShipCheck (after sprint 1)</title>
+<style>
+  body { font-family: system-ui, "Segoe UI", sans-serif; margin: 0; background: #f6f7f9; color: #14213d; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 24px; }
+  h1 { margin: 0 0 4px; font-size: 32px; }
+  .sub { color: #5b6477; margin: 0 0 24px; }
+  .card { background: #fff; border-radius: 12px; padding: 32px; box-shadow: 0 1px 3px rgba(20,33,61,.12); text-align: center; }
+  .rate { font-size: 120px; font-weight: 800; line-height: 1; color: #0f9d6b; }
+  .count { font-size: 22px; color: #5b6477; margin-top: 8px; }
+  .meta { margin-top: 16px; color: #5b6477; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ShipCheck</h1>
+  <p class="sub">Should we ship the Registration Advisor agent?</p>
+  <div id="app"></div>
+</main>
+<script src="../start/data.js"></script>
+<script>
+  const cases = EVAL_RUN.cases;
+  const passed = cases.filter(c => c.pass).length;
+  const rate = Math.round((passed / cases.length) * 100);
+  document.getElementById("app").innerHTML = `
+    <div class="card">
+      <div class="rate">${rate}%</div>
+      <div class="count">${passed} of ${cases.length} cases passed</div>
+      <div class="meta">${EVAL_RUN.agent} &middot; run ${EVAL_RUN.runDate}</div>
+    </div>`;
+</script>
+</body>
+</html>

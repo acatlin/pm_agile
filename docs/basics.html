@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agile basics</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <p class="eyebrow">Page 2 of 6 &middot; 10 minute read</p>
+  <h1>Agile basics</h1>
+  <p class="lede">Agile began as a reaction to a way of running projects that looked rational and kept failing. To understand agile, start with what it replaced.</p>
+
+  <h2>The plan-first approach, known as waterfall</h2>
+  <p>For decades, large software projects were run in a fixed sequence of phases. Each phase finished before the next began, like water falling down a staircase.</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>1. Requirements</th><th>2. Design</th><th>3. Build</th><th>4. Test</th><th>5. Release</th></tr>
+    <tr><td>Write down everything the customer wants.</td><td>Design the whole system on paper.</td><td>Write all the code.</td><td>Check it against the requirements.</td><td>Hand it over.</td></tr>
+  </table>
+  </div>
+  <p>This works when you can know the requirements in advance and they stay put, as with a bridge. It fails when either condition is false, because the customer first sees a working product at step 5, often a year or more after step 1. If the requirements were misunderstood, or the world changed, you find out at the most expensive possible moment.</p>
+  <p>The paper usually cited as the origin of waterfall, Winston Royce's 1970 <a href="https://www.praxisframework.org/files/royce1970.pdf">Managing the Development of Large Software Systems</a>, never uses the word. Royce drew the sequence and then warned that following it without going back to earlier steps was risky.</p>
+
+  <h2>The Agile Manifesto</h2>
+  <p>In February 2001, seventeen software practitioners met at a ski lodge in Utah. They had each been experimenting with lighter ways of working. They agreed on a one-page statement, the <a href="https://agilemanifesto.org/">Manifesto for Agile Software Development</a>. Its core is four value statements:</p>
+  <blockquote>
+    <strong>Individuals and interactions</strong> over processes and tools<br>
+    <strong>Working software</strong> over comprehensive documentation<br>
+    <strong>Customer collaboration</strong> over contract negotiation<br>
+    <strong>Responding to change</strong> over following a plan
+    <cite>"That is, while there is value in the items on the right, we value the items on the left more."</cite>
+  </blockquote>
+  <p>Read the last line twice. The Manifesto does not say plans and documents are worthless. It says that when the two sides pull against each other, the left side wins.</p>
+  <p>Behind the values sit <a href="https://agilemanifesto.org/principles.html">twelve principles</a>. Four of them carry most of the weight:</p>
+  <ul>
+    <li>"Our highest priority is to satisfy the customer through early and continuous delivery of valuable software."</li>
+    <li>"Welcome changing requirements, even late in development."</li>
+    <li>"Working software is the primary measure of progress."</li>
+    <li>"At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly."</li>
+  </ul>
+  <div class="note">
+    <span class="label">Agile is a set of values. Scrum and Kanban are methods.</span>
+    <p>People often say "agile" when they mean a specific method with specific meetings. Keep the two apart. You can hold every meeting and learn nothing from your customer, and you can skip the meetings and still work in an agile way.</p>
+  </div>
+
+  <h2>The vocabulary you will hear</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th style="width:170px">Term</th><th>Plain meaning</th></tr>
+    <tr><td><strong>Iteration</strong> or <strong>sprint</strong></td><td>A short, fixed period, commonly one or two weeks, in which the team builds a small, usable piece of the product.</td></tr>
+    <tr><td><strong>Increment</strong></td><td>The working piece produced in a sprint, added to everything built before.</td></tr>
+    <tr><td><strong>Product backlog</strong></td><td>One ordered list of everything that might be built. The top is what comes next. It is expected to change.</td></tr>
+    <tr><td><strong>User story</strong></td><td>A backlog item written from the user's point of view: "As a <em>student</em>, I want <em>to see the drop deadline</em>, so that <em>I don't miss it</em>."</td></tr>
+    <tr><td><strong>Acceptance criteria</strong></td><td>The conditions that must be true for a story to count as finished. Agreed before building.</td></tr>
+    <tr><td><strong>Product owner</strong></td><td>The person who decides the order of the backlog and speaks for the customer. In many companies this is the product manager.</td></tr>
+    <tr><td><strong>Sprint review</strong></td><td>At the end of a sprint, the team shows working software to stakeholders and gets feedback.</td></tr>
+    <tr><td><strong>Retrospective</strong></td><td>The team discusses how it worked, and picks something to improve next sprint.</td></tr>
+    <tr><td><strong>Velocity</strong></td><td>How much the team typically finishes per sprint. Used for forecasting, not for judging people.</td></tr>
+  </table>
+  </div>
+
+  <h2>Scrum: the most common method</h2>
+  <p><a href="https://scrumguides.org/scrum-guide.html">The Scrum Guide</a> is thirteen pages and free. It rests on three ideas, which it calls pillars: <strong>transparency</strong> (everyone can see the real state of the work), <strong>inspection</strong> (look at it often) and <strong>adaptation</strong> (change course when what you see calls for it). The structure is small enough to memorise.</p>
+  <div class="grid three">
+    <div class="card"><h3>3 accountabilities</h3><ul><li>Product Owner</li><li>Scrum Master</li><li>Developers</li></ul></div>
+    <div class="card"><h3>5 events</h3><ul><li>The Sprint (one month or less)</li><li>Sprint Planning</li><li>Daily Scrum (15 minutes)</li><li>Sprint Review</li><li>Sprint Retrospective</li></ul></div>
+    <div class="card"><h3>3 artifacts</h3><ul><li>Product Backlog, aimed at a Product Goal</li><li>Sprint Backlog, aimed at a Sprint Goal</li><li>Increment, which must meet the Definition of Done</li></ul></div>
+  </div>
+  <p>A sprint runs like this. In <strong>planning</strong>, the team takes items from the top of the backlog and agrees a sprint goal. Each day there is a 15-minute <strong>daily scrum</strong> to coordinate. At the end, the <strong>review</strong> looks at the product with stakeholders, and the <strong>retrospective</strong> looks at how the team worked. Then the next sprint begins.</p>
+
+  <h2>Kanban: the other common method</h2>
+  <p><a href="https://www.atlassian.com/agile/kanban">Kanban</a> has no sprints. Work items are cards on a board with columns such as To do, Doing and Done. Its main rule is a <strong>limit on work in progress</strong>: for example, no more than five cards in Doing. When a card finishes, the team pulls the next one. The limit forces the team to finish things before starting more, which shortens the time each item takes.</p>
+  <p>Both methods cap how much work enters the team, and both create a queue of waiting work. In Scrum that queue is the product backlog.</p>
+
+  <h2>Writing a good user story</h2>
+  <p>A story is a promise to have a conversation. Bill Wake's <a href="https://xp123.com/invest-in-good-stories-and-smart-tasks/">INVEST</a> checklist says a good one is Independent, Negotiable, Valuable, Estimable, Small and Testable. Compare:</p>
+  <div class="grid two">
+    <div class="card"><h3>Weak</h3><p>"Build the recommendation engine."</p><p>No user, no benefit, no way to tell when it is done, and far too big.</p></div>
+    <div class="card"><h3>Better</h3><p>"As a first-term student, I want to see which courses I am eligible for, so that I do not register for one I will be removed from."</p><p><em>Acceptance:</em> given my completed courses, the list excludes any course whose prerequisites I lack.</p></div>
+  </div>
+
+  <h2>The minimum viable product</h2>
+  <p>A <strong>minimum viable product</strong> (MVP) is the smallest thing you can put in front of a real user to learn whether you are on the right track. It is not the first fragment of the final product.</p>
+  <p>Henrik Kniberg's well-known <a href="https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp">skateboard drawing</a> makes the point. A customer needs to get from A to B faster. One team delivers a wheel, then a chassis, then a body, then finally a car. Nothing is usable until the end. Another team delivers a skateboard, then a scooter, a bicycle, a motorcycle and a car. Every step can be ridden, and every step teaches the team something about what the customer needs. His question to ask: "What is the cheapest and fastest way we can start learning?"</p>
+
+  <h2>Honest criticism</h2>
+  <p>Agile has critics among its own founders. Dave Thomas, a Manifesto signatory, wrote that "the word 'agile' has been subverted to the point where it is effectively meaningless" and that it should be an adjective, not a product you buy (<a href="https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html">Agile is Dead (Long Live Agility)</a>). Martin Fowler calls much of what companies practise "faux-agile": the meetings without the learning (<a href="https://martinfowler.com/articles/agile-aus-2018.html">The State of Agile Software in 2018</a>). Ron Jeffries describes "<a href="https://ronjeffries.com/articles/016-09ff/defense/">Dark Scrum</a>", where the daily meeting becomes a tool for pressure.</p>
+  <p>Their shared point is useful for a newcomer: judge a team by whether it learns from customers in short cycles, not by whether it uses the vocabulary.</p>
+
+  <div class="note">
+    <span class="label">Check your understanding</span>
+    <p>1. Your team holds daily stand-ups and two-week sprints, but stakeholders see the product once a quarter. Is the team agile? 2. Rewrite "Add a dashboard" as a user story with one acceptance criterion. 3. What is the "skateboard" for a product that predicts hospital readmissions?</p>
+  </div>
+
+  <div class="pager"><a href="index.html">&larr; Start</a><a href="product-loop.html">Product loop &rarr;</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

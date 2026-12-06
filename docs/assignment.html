@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assignment: three sprints with an agent as your dev team</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <p class="eyebrow">Assignment &middot; 3 to 4 hours &middot; individual or pairs</p>
+  <h1>Three sprints with an agent as your development team</h1>
+  <p class="lede">You are the product manager for a small agentic application. Claude Code is your development team. A simulated customer reviews your work at the end of each sprint and, like real customers, has not told you everything. Your job is to deliver something she would put in front of real students, and to notice what you learn along the way.</p>
+
+  <div class="note green">
+    <span class="label">What this assignment is testing</span>
+    <p>Not your code. Building will be fast. You are graded on product judgment: how you order work, how you respond to feedback, how you define "good enough" for an AI system, and how honestly you reflect on it.</p>
+  </div>
+
+  <h2>The situation</h2>
+  <p>Dana Okafor runs the Registrar's Office at the (fictional) Hartwell Graduate School of Data Science. Every term her team of four is buried in student email. She wants a <strong>Registration Advisor</strong>: an AI agent students can ask about registration. Her written brief is in the starter kit.</p>
+  <p>The product is small on purpose. The agent is a set of instructions (<code>agent/AGENT.md</code>) plus data files (course catalog, term policies). Claude Code runs it by starting a fresh subagent that follows those instructions. You need no API key and no other software.</p>
+
+  <h2>What you need</h2>
+  <ul>
+    <li>Claude Code installed and working.</li>
+    <li>Git.</li>
+    <li>The starter kit: <a href="downloads/agile-assignment-starter.zip">agile-assignment-starter.zip</a> (or the <code>assignment-starter</code> folder of the <a href="https://github.com/acatlin/pm_agile">repository</a>).</li>
+  </ul>
+
+  <h2>Two rules</h2>
+  <ol>
+    <li><strong>Do not open <code>.claude/agents/customer.md</code>.</strong> It contains what the customer has not told you. Reading it is like reading your customer's mind: you would skip the part that teaches something. Your reflection is graded on what you discovered and how.</li>
+    <li><strong>You decide; Claude Code builds.</strong> You may ask Claude Code for options and opinions. The backlog order, the sprint goals and the "ship or not" calls are yours, and you must be able to explain them.</li>
+  </ol>
+
+  <h2>Step by step</h2>
+
+  <h3>Part 0. Set up (10 minutes)</h3>
+  <ol class="steps">
+    <li><strong>Unzip and start.</strong>
+<pre><code>cd agile-assignment-starter
+git init
+git add -A
+git commit -m "Starter kit"
+claude</code></pre></li>
+    <li><strong>Read</strong> <code>BRIEF.md</code>, then skim <code>data/policies.md</code> and <code>data/catalog.json</code>. Read <code>CLAUDE.md</code> to see the rules your development team follows.</li>
+  </ol>
+
+  <h3>Part 1. Discovery and the first backlog (30 minutes)</h3>
+  <ol class="steps">
+    <li><strong>Write the product goal.</strong> One sentence at the top of <code>BACKLOG.md</code>: who is this for, and what changes for them?</li>
+    <li><strong>Interview the customer (optional but wise).</strong> You may ask Dana up to five questions before you build anything. Write them yourself first. Open questions about her problem work better than questions about features.
+      <div class="prompt"><pre>Hold a discovery interview with the customer agent. This is a discovery interview, before sprint 1. Ask her these questions one at a time and write her answers word for word into sprints/discovery.md:
+1. ...
+2. ...</pre></div></li>
+    <li><strong>Draft the backlog.</strong> Write six to ten user stories with acceptance criteria and a rough size. You can ask Claude Code for a first draft, then edit it hard.
+      <div class="prompt"><pre>Read BRIEF.md and sprints/discovery.md if it exists. Propose 8 user stories for BACKLOG.md in the format already in that file, each with acceptance criteria and a size (S, M or L). Do not order them; I will. Do not build anything.</pre></div></li>
+    <li><strong>Order it.</strong> Put the stories in priority order yourself. Add a line to the change log saying why the top three are on top. Commit: <code>git commit -am "First backlog"</code>.</li>
+  </ol>
+
+  <h3>Part 2. Sprint 1 (about 45 minutes)</h3>
+  <ol class="steps">
+    <li><strong>Plan.</strong> Choose a sprint goal: one sentence about an outcome, small enough to finish. Pull one to three stories from the top.
+      <div class="prompt"><pre>We are starting sprint 1. Copy sprints/TEMPLATE to sprints/sprint-1. My sprint goal is: [your goal]. I am pulling stories [numbers] from BACKLOG.md. Fill in plan.md. For each story, propose 3 to 5 eval cases in the format of evals/cases.md, written the way a real student would type, and add them to that file. Show me the plan and the cases. Do not build yet.</pre></div>
+      Read the eval cases. Fix any whose "good answer" is vague. These are your acceptance tests.</li>
+    <li><strong>Build.</strong>
+      <div class="prompt"><pre>Build sprint 1: make the smallest change to agent/AGENT.md that satisfies this sprint's stories. Nothing from later stories. Then run all the evals as described in CLAUDE.md and write evals/results-sprint-1.md with the pass rate overall and by category, and the full answer for every failed case.</pre></div></li>
+    <li><strong>Inspect.</strong> Read the results file and at least five full answers yourself. Ask one question of your own:
+      <div class="prompt"><pre>Run this student question through the agent and show me the answer word for word: [a question in your own words]</pre></div></li>
+    <li><strong>Review with the customer.</strong> Pick three questions that show what you built, including one you are unsure about.
+      <div class="prompt"><pre>Run the sprint 1 review with the customer agent. Run these three questions through the agent and show her the full transcripts along with the eval pass rates:
+1. ...
+2. ...
+3. ...
+Write what she says, word for word, in sprints/sprint-1/review.md. Do not change the product or the backlog.</pre></div>
+      You may ask her follow-up questions the same way. Ask at least one.</li>
+    <li><strong>Update the backlog.</strong> Do this yourself. Add, remove, split and reorder stories in light of the review. Record what moved and why in the change log. Fill in "What surprised us" in <code>review.md</code>.</li>
+    <li><strong>Retrospective.</strong> Fill in <code>sprints/sprint-1/retro.md</code>. This is about how you worked, not about the product. You may ask your team for its view:
+      <div class="prompt"><pre>For the sprint 1 retrospective: from your side as the development team, what in my stories, acceptance criteria or instructions slowed you down or left you guessing? Give me three specific observations. Do not change any files.</pre></div>
+      Choose one specific change for next sprint.</li>
+    <li><strong>Commit and tag.</strong>
+      <div class="prompt"><pre>Commit everything with the message "Sprint 1: [sprint goal]" and tag it sprint-1.</pre></div></li>
+  </ol>
+
+  <h3>Part 3. Sprints 2 and 3 (about 45 minutes each)</h3>
+  <p>Repeat the seven steps, changing "sprint 1" to "sprint 2" and then "sprint 3" in the prompts. Three things to do differently:</p>
+  <ul>
+    <li><strong>Start each sprint from the reordered backlog,</strong> not from your original plan.</li>
+    <li><strong>Grow the eval set.</strong> Every piece of customer feedback and every failure you notice becomes at least one new case. By sprint 3 you should have at least 20 cases across all four categories, including questions the agent should decline.</li>
+    <li><strong>Before the sprint 3 review, set a release threshold.</strong> Write in <code>sprints/sprint-3/plan.md</code> what pass rates, by category, you would require before real students use this, and why. Then see whether you meet it.</li>
+  </ul>
+  <p>Expect at least one change you did not plan for. How you handle it is part of the grade.</p>
+
+  <h3>Part 4. Reflection (30 minutes)</h3>
+  <p>Fill in <code>REFLECTION.md</code> (500 to 700 words) in your own words. Point to evidence: a commit, a backlog change, a quote from a review, an eval number. Commit and tag <code>final</code>.</p>
+
+  <h2>What to submit</h2>
+  <p>A link to your repository (or a zip of it), containing:</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Item</th><th>Where</th></tr>
+    <tr><td>Backlog with product goal and change log</td><td><code>BACKLOG.md</code></td></tr>
+    <tr><td>The agent</td><td><code>agent/AGENT.md</code> (and any changes to <code>data/</code>)</td></tr>
+    <tr><td>Eval cases and three results files</td><td><code>evals/</code></td></tr>
+    <tr><td>Plan, review and retrospective for each sprint</td><td><code>sprints/sprint-1</code>, <code>-2</code>, <code>-3</code></td></tr>
+    <tr><td>Git history with tags <code>sprint-1</code>, <code>sprint-2</code>, <code>sprint-3</code>, <code>final</code></td><td>the repository</td></tr>
+    <tr><td>Reflection</td><td><code>REFLECTION.md</code></td></tr>
+  </table>
+  </div>
+
+  <h2>How it is graded (100 points)</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Criterion</th><th>Points</th><th>What strong work looks like</th></tr>
+    <tr><td>Backlog and prioritization</td><td>20</td><td>Stories name a user and a benefit, and have checkable acceptance criteria. The order changes between sprints, and the change log explains each move by what was learned.</td></tr>
+    <tr><td>Sprint discipline</td><td>15</td><td>Each sprint has an outcome-focused goal and a small scope that was finished. Tags mark three working increments.</td></tr>
+    <tr><td>Use of customer feedback</td><td>20</td><td>Reviews show real transcripts. The customer's words are recorded. The next sprint visibly responds. Follow-up questions dig into her problem.</td></tr>
+    <tr><td>Evals as acceptance criteria</td><td>20</td><td>Twenty or more realistic cases in four categories. Cases added in response to feedback and failures. Results reported by category. A justified release threshold.</td></tr>
+    <tr><td>Retrospectives</td><td>10</td><td>Specific observations about how the work went, one concrete change per sprint, and a check on whether the last change helped.</td></tr>
+    <tr><td>Reflection</td><td>15</td><td>Honest, specific, tied to evidence. Takes a reasoned position on agile with agents.</td></tr>
+  </table>
+  </div>
+
+  <h2>Tips</h2>
+  <ul>
+    <li>If a sprint feels too big, it is. Cut scope and keep the review.</li>
+    <li>Show the customer failures as well as successes. You learn more.</li>
+    <li>When the agent gets something wrong, resist fixing that one answer. Ask what kind of mistake it is, add a case for it, then fix the cause.</li>
+    <li>If Claude Code builds more than you asked for, say so and have it removed. Then ask yourself what in your story invited it.</li>
+    <li>Stuck on the concepts? Use the <a href="tutor.html">AI tutor</a>.</li>
+  </ul>
+
+  <div class="pager"><a href="demo.html">&larr; Demo</a><a href="tutor.html">AI tutor &rarr;</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "note": "Fictional sample records for a class exercise.",
+  "students": [
+    { "id": "S1001", "name": "Maya Lindqvist", "completed": ["DS 500", "DS 510"], "in_progress": [], "completed_credits": 6, "holds": [] },
+    { "id": "S1002", "name": "Leo Tanaka", "completed": ["DS 500"], "in_progress": [], "completed_credits": 3, "holds": ["financial"] },
+    { "id": "S1003", "name": "Priya Raman", "completed": ["DS 500", "DS 510", "DS 520", "DS 530", "DS 550", "DS 580", "DS 570"], "in_progress": [], "completed_credits": 21, "holds": [] },
+    { "id": "S1004", "name": "Sam Adeyemi", "completed": ["DS 500", "DS 510"], "in_progress": ["DS 520"], "completed_credits": 6, "holds": [] },
+    { "id": "S1005", "name": "Elena Petrova", "completed": ["DS 500", "DS 510", "DS 520", "DS 530", "DS 540", "DS 550", "DS 570", "DS 580"], "in_progress": [], "completed_credits": 24, "holds": ["advising"] }
+  ]
+}

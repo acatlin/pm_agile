@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does agile still matter when agents write the code?</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <p class="eyebrow">Page 5 of 6 &middot; 9 minute read</p>
+  <h1>Does agile still matter when agents write the code?</h1>
+  <p class="lede">Agile was designed around a fact that is no longer true: that writing code is slow and expensive. With coding agents, a feature that took a team two weeks can appear in an afternoon. Serious people now argue that agile is obsolete, and equally serious people argue it matters more than ever. This page gives both cases fairly, and then a way to reconcile them.</p>
+
+  <div class="versus">
+    <div class="card less"><h3>The case that agile matters less</h3><p>The rituals were built for human-speed coding. Sprints, story points and tickets are now the slow part.</p></div>
+    <div class="card more"><h3>The case that agile matters more</h3><p>Agile was never about typing speed. It is about learning what to build, and that is now the bottleneck.</p></div>
+  </div>
+
+  <h2>The case that agile matters less</h2>
+
+  <h3>1. The two-week sprint is too slow</h3>
+  <p>If an agent builds a story in minutes, a fortnightly planning cycle becomes the delay it was meant to prevent. Amazon Web Services has published a replacement method, the AI-Driven Development Life Cycle, in which "traditional 'sprints' are replaced by 'bolts' – shorter, more intense work cycles measured in hours or days rather than weeks" (<a href="https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/">AWS, 2025</a>). Steve Jones of Capgemini goes further and argues that AI has killed the Agile Manifesto "because Agentic SDLCs are too fast for Agile" (reported by <a href="https://www.infoq.com/news/2026/02/ai-agile-manifesto-debate">InfoQ, 2026</a>).</p>
+
+  <h3>2. Estimation and velocity lose their meaning</h3>
+  <p>Story points estimate human effort. When drafting code is nearly free and checking it is the real cost, counting points measures the wrong thing. This concession comes from inside the Scrum community: "Velocity becomes a vanity metric" (<a href="https://www.scrum.org/resources/blog/velocity-agent-efficiency-evidence-based-management-ai-era">Scrum.org, 2026</a>).</p>
+
+  <h3>3. Specifications or prototypes replace the backlog of tickets</h3>
+  <p>Two opposite practices are squeezing the user-story ticket. One says the specification is the real product: Sean Grove of OpenAI argues that code is a "lossy projection" of intent, and that a clear, versioned spec is the durable artifact (<a href="https://www.youtube.com/watch?v=8rABwKRsec4">The New Code</a>, 22-minute talk). The other says skip the documents and build: the lead of the Claude Code team says, "There's just no way we could have shipped this if we started with static mocks and Figma or if we started with a PRD" (<a href="https://newsletter.pragmaticengineer.com/p/building-claude-code-with-boris-cherny">Pragmatic Engineer, 2026</a>).</p>
+
+  <h3>4. Up-front planning is cheap again</h3>
+  <p>Agile reacted against months of design before any code. But when an agent can turn a careful plan into software in an hour, a short burst of planning pays for itself. Addy Osmani describes his workflow as spec and plan first, then small steps, and credits Les Orchard for the phrase "waterfall in 15 minutes" (<a href="https://addyosmani.com/blog/ai-coding-workflow/">Osmani, 2026</a>).</p>
+
+  <h3>5. Team shapes are changing</h3>
+  <p>Scrum assumes a cross-functional team of several people with defined roles. Agent-heavy teams are smaller and roles blur. Hard data on team size is still missing, and a Thoughtworks retreat of senior practitioners admitted that "nobody at the retreat could define what product managers will do in an AI-driven world" (<a href="https://www.thoughtworks.com/content/dam/thoughtworks/documents/report/tw_future%20_of_software_development_retreat_%20key_takeaways.pdf">Thoughtworks, 2026</a>).</p>
+
+  <h2>The case that agile matters more</h2>
+
+  <h3>1. The bottleneck moved; it did not disappear</h3>
+  <p>The same Thoughtworks retreat reported that faster coding has not produced faster delivery: "It is the same speed with more frustration, because the bottleneck has shifted from engineering capacity to everything else." Telemetry from more than 10,000 developers found that high-adoption teams merged 98% more pull requests, while review time rose 91% and company-level outcomes did not measurably improve (<a href="https://www.faros.ai/blog/ai-productivity-paradox-report-2025">Faros AI, 2025</a>; a vendor study, so read it with that in mind).</p>
+
+  <h3>2. Small batches are measurably more valuable with AI</h3>
+  <p>The 2025 DORA research, based on nearly 5,000 respondents, found that "AI doesn't fix a team; it amplifies what's already there," and that AI adoption still has "a negative relationship with software delivery stability" (<a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report">DORA, 2025</a>). Among seven practices that amplify AI's benefit, it names working in small batches and a focus on users. Without the second, teams "may just be moving quickly in the wrong direction" (<a href="https://cloud.google.com/blog/products/ai-machine-learning/introducing-doras-inaugural-ai-capabilities-model">DORA AI Capabilities Model</a>).</p>
+
+  <h3>3. Fast feedback is what makes agents safe to use</h3>
+  <p>Kent Beck, a signatory of the Manifesto, separates "vibe coding", where you do not look at the code, from "augmented coding", where you care about "the code, its complexity, the tests, &amp; their coverage" and drive the agent with tests (<a href="https://newsletter.kentbeck.com/p/augmented-coding-beyond-the-vibes">Beck, 2025</a>). Simon Willison observes that agents reward exactly the classic disciplines: automated tests, version control, small changes, review (<a href="https://simonwillison.net/2025/Oct/7/vibe-engineering/">Vibe engineering</a>). Anthropic's own advice for Claude Code is to give the agent a check to run and ask for evidence (<a href="https://code.claude.com/docs/en/best-practices">Best practices</a>).</p>
+  <p>An honest caveat: in a small experiment, Birgitta Böckeler found "no clearly discernable difference" from making an autonomous agent follow test-first steps, at three times the cost. Her reading is that the benefit of test-driven development depends on a human being in the loop (<a href="https://martinfowler.com/articles/exploring-gen-ai/tdd-in-the-agent-loop.html">martinfowler.com</a>).</p>
+
+  <h3>4. Knowing what the customer needs is now the scarce thing</h3>
+  <p>Dave West, the head of Scrum.org, read the AWS method and replied that it has no product goal, no stakeholder validation and no retrospective: "You can execute this entire method perfectly and still ship the wrong thing, faster" (<a href="https://www.scrum.org/resources/blog/aws-ai-dlc-why-ai-coding-still-needs-human-accountability">West, 2026</a>). When building is cheap, the value of each cycle is decided by whether you built the right thing.</p>
+
+  <h3>5. Heavy specifications repeat an old mistake</h3>
+  <p>Böckeler tried three spec-driven tools and found one turned a small bug fix into four user stories and sixteen acceptance criteria: "I'd rather review code than all these markdown files" (<a href="https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html">martinfowler.com, 2025</a>). François Zaninotto titles his critique plainly: <a href="https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html">"The Waterfall Strikes Back"</a>. The Thoughtworks retreat warned that very large AI-written changes are "pushing some teams back toward waterfall-like patterns".</p>
+
+  <h2>What the evidence says about speed</h2>
+  <p>Be careful with productivity claims in either direction. In a 2025 randomised trial, 16 experienced open-source developers took 19% <em>longer</em> with AI tools while believing they were 20% faster (<a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR, 2025</a>). In a larger 2026 follow-up, returning developers were an estimated 18% faster, with a wide margin of error, and METR called its own figure an unreliable signal because developers now refuse to work without AI (<a href="https://metr.org/blog/2026-02-24-uplift-update/">METR, 2026</a>). The lesson is an agile one: measure outcomes instead of trusting how fast it feels.</p>
+
+  <h2>A way to reconcile the two cases</h2>
+  <p>Almost every credible source draws the same line. Agile has two layers, and agents affect them differently.</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Under pressure: the mechanics</th><th>Reinforced: the principles</th></tr>
+    <tr><td>Two-week time-boxes</td><td>Short feedback loops (now hours, not weeks)</td></tr>
+    <tr><td>Story points and velocity</td><td>Working software as the measure of progress</td></tr>
+    <tr><td>Hand-written tickets for every task</td><td>Small batches that can be reviewed and reversed</td></tr>
+    <tr><td>Daily status meetings</td><td>Close contact with the customer</td></tr>
+    <tr><td>Fixed roles and team sizes</td><td>Regular reflection on how the work is going</td></tr>
+  </table>
+  </div>
+  <p>The Thoughtworks retreat, held for the Manifesto's 25th anniversary, titled a section "Agile is evolving, not dying" and described rigor as migrating "to specs, tests, constraints, and risk management." Sonya Siderova's one-line version: "Agile isn't dead. It's optimizing a constraint that moved." Martin Fowler's judgment on writing a new manifesto is that it is "way too early": "People are still experimenting with ideas, still trying stuff" (<a href="https://www.theregister.com/2026/02/20/from_agile_to_ai_anniversary/">The Register, 2026</a>).</p>
+
+  <div class="note green">
+    <span class="label">A working position for a product manager</span>
+    <p>When building is cheap, three things become expensive: <strong>deciding</strong> what is worth building, <strong>checking</strong> that what was built is right, and <strong>learning</strong> from customers fast enough to keep up with your own output. Keep any practice that shortens those three. Drop any ritual that does not.</p>
+  </div>
+
+  <h2>Form your own view</h2>
+  <p>Read one pair of opposing sources (about 15 minutes), then answer the questions.</p>
+  <ul>
+    <li><strong>Pair A:</strong> the <a href="https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/">AWS AI-DLC post</a> and <a href="https://www.scrum.org/resources/blog/aws-ai-dlc-why-ai-coding-still-needs-human-accountability">Dave West's reply</a>.</li>
+    <li><strong>Pair B:</strong> Sean Grove's talk <a href="https://www.youtube.com/watch?v=8rABwKRsec4">The New Code</a> and <a href="https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html">The Waterfall Strikes Back</a>.</li>
+    <li><strong>Both sides in one short piece:</strong> <a href="https://www.infoq.com/news/2026/02/ai-agile-manifesto-debate">Does AI Make the Agile Manifesto Obsolete?</a> (InfoQ).</li>
+  </ul>
+  <ol>
+    <li>Which agile practice would you drop first on a team where agents write most of the code? What risk does dropping it create?</li>
+    <li>If a feature costs ten minutes to build, is it still worth asking a customer before building it? When is it cheaper to build and show?</li>
+    <li>Agents can produce more than people can review. What is the agile response to that?</li>
+  </ol>
+  <p>You will test your answers against experience in the <a href="assignment.html">assignment</a>.</p>
+
+  <div class="pager"><a href="ai-products.html">&larr; AI products</a><a href="resources.html">Resources &rarr;</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

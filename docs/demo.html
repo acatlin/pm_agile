@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live demo: two sprints in ten minutes</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <p class="eyebrow">Classroom demo &middot; 10 minutes</p>
+  <h1>Two sprints in ten minutes</h1>
+  <p class="lede">The class is the customer. Claude Code is the development team. The instructor is the product manager. In two very short sprints the class watches a plan meet working software, and sees the plan change.</p>
+
+  <div class="note green">
+    <span class="label">What the demo shows</span>
+    <p>A sensible-looking backlog put "export to PDF" and "dark mode" near the top. After one sprint of working software, the class itself asks for something the plan had ranked sixth, and that item turns out to decide whether the product ships. That is the whole argument for agile, experienced rather than explained.</p>
+  </div>
+
+  <h2>The product: ShipCheck</h2>
+  <p>A university is about to release a <strong>Registration Advisor</strong> agent that answers student questions about deadlines, prerequisites and policies. The team ran the agent on 40 test questions. ShipCheck is a one-page dashboard that helps the product manager answer one question: <em>should we ship it?</em></p>
+  <p>The data has a trap in it. The overall pass rate is 80%, which sounds fine. But the agent passes only 4 of 10 deadline questions, and every one of those failures is the harmful kind: a confident wrong date.</p>
+
+  <div class="grid three">
+    <a class="card" href="demo/start/index.html"><span class="num">BEFORE</span><h3>Starting point</h3><p>An empty page and a data file.</p></a>
+    <a class="card" href="demo/sprint1/index.html"><span class="num">AFTER SPRINT 1</span><h3>Overall pass rate</h3><p>"80%. Ship it?"</p></a>
+    <a class="card" href="demo/sprint2/index.html"><span class="num">AFTER SPRINT 2</span><h3>By category and harm</h3><p>"Deadlines: 40%. Do not ship."</p></a>
+  </div>
+  <p>These three snapshots are the worked solution. If the live build misbehaves, open them instead and keep talking. Nothing is lost.</p>
+
+  <h2>Before class (5 minutes, once)</h2>
+  <ol class="steps">
+    <li><strong>Get the files.</strong> Clone the repository and copy the starting folder somewhere disposable.
+<pre><code>git clone https://github.com/acatlin/pm_agile.git
+cp -r pm_agile/docs/demo/start shipcheck
+cd shipcheck</code></pre></li>
+    <li><strong>Open two windows side by side.</strong> A browser showing <code>shipcheck/index.html</code> (double-click the file; no server needed), and a terminal running <code>claude</code> in the <code>shipcheck</code> folder.</li>
+    <li><strong>Open <code>BACKLOG.md</code></strong> in a third tab or have it on a slide. Students need to see the seven stories and their order.</li>
+    <li><strong>Rehearse once.</strong> Each build takes Claude Code roughly one to two minutes. Reset with <code>git checkout .</code> or by copying the folder again.</li>
+  </ol>
+
+  <h2>Run of show</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th style="width:86px">Time</th><th>What you do</th><th>What you say</th></tr>
+    <tr><td>0:00<br>1 min</td><td>Show the empty page and the backlog.</td><td>"Here is our plan: seven features, in priority order, written before anyone saw anything. You are my customer. In waterfall we would now build all seven and meet again in three months. Instead we will build only the top one and then talk."</td></tr>
+    <tr><td>1:00<br>3 min</td><td><strong>Sprint 1.</strong> Paste prompt 1. While it builds, ask the class to predict the pass rate. Refresh the browser.</td><td>"Sprint goal: tell the product manager how the agent did overall. That is one story. Notice the acceptance criteria: that is how we will know it is done."</td></tr>
+    <tr><td>4:00<br>2 min</td><td><strong>Sprint review.</strong> Show the page: 80%.</td><td>"80% of answers passed. Hands up: who would release this to every student tomorrow?" Wait. Someone will ask <em>which</em> 20% failed. If nobody does, ask: "What would you want to know before you put your name on that decision?"</td></tr>
+    <tr><td>6:00<br>1 min</td><td><strong>Reprioritize.</strong> In <code>BACKLOG.md</code>, move stories 6 and 7 to the top, live, in front of them.</td><td>"Your question was story 6. PDF export and dark mode were ranked above it. Nobody was foolish; we just could not see this until something real was on the screen. The plan changes now, and it costs us one minute."</td></tr>
+    <tr><td>7:00<br>2 min</td><td><strong>Sprint 2.</strong> Paste prompt 2. Refresh.</td><td>While it builds: "Guess which category is weakest." After: "Deadlines, 40%. Six confident wrong dates. A student who trusts one of these misses a deadline. The average hid it."</td></tr>
+    <tr><td>9:00<br>1 min</td><td><strong>Retrospective.</strong> One question to the room.</td><td>"If we had followed the original plan, what would we have built next? A PDF export of a misleading number. What should we do differently next sprint?" Take one answer.</td></tr>
+  </table>
+  </div>
+
+  <h2>The prompts</h2>
+  <h3>Prompt 1 (sprint 1)</h3>
+  <div class="prompt"><pre>You are the development team. Read BACKLOG.md. Build only story 1, the smallest version that meets its acceptance criteria. Edit index.html only. The data is already loaded from data.js as EVAL_RUN. Do not build anything from the other stories. When done, tell me in one sentence what you built.</pre></div>
+
+  <h3>Prompt 2 (sprint 2)</h3>
+  <div class="prompt"><pre>The customer reviewed sprint 1 and we reprioritized. Read BACKLOG.md again. Build the two stories now at the top: pass rate by category (weakest category first, as horizontal bars) and a table of failed cases with the most harmful first. Keep the overall pass rate. Edit index.html only. Nothing else from the backlog.</pre></div>
+
+  <h2>Debrief questions (use two or three)</h2>
+  <ul>
+    <li>Which line of the Agile Manifesto did you just watch happen? (Responding to change over following a plan; working software over comprehensive documentation; customer collaboration.)</li>
+    <li>The code took two minutes to write. What took the rest of the time? (Deciding what mattered. That is the product manager's job, and agents do not remove it.)</li>
+    <li>What was our "definition of done" for the agent itself? (We never said. An 80% average is not one. For AI products, the eval suite and its thresholds are the acceptance criteria.)</li>
+    <li>What goes at the top of the <em>agent's</em> backlog now? (Fix deadline answers. The delivery work just produced a discovery finding: the loop closed.)</li>
+  </ul>
+
+  <h2>If something goes wrong</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Problem</th><th>What to do</th></tr>
+    <tr><td>Claude Code builds more than asked</td><td>Use it: "The team built things nobody prioritized. In a retrospective we would tighten the story." Then carry on.</td></tr>
+    <tr><td>The build is slow or fails</td><td>Open the snapshot for that sprint from the links above and continue the conversation.</td></tr>
+    <tr><td>No network or no Claude Code</td><td>Run the whole demo from the three snapshots. The reveal works the same way.</td></tr>
+    <tr><td>Nobody asks which cases failed</td><td>Ask: "Would you sign off on this with your name?" or "Is a wrong deadline as bad as a declined housing question?"</td></tr>
+    <tr><td>The class asks for something else first</td><td>Good. Add it to the backlog live, ask them to rank it against story 6, and build what they choose. The lesson holds.</td></tr>
+  </table>
+  </div>
+
+  <h2>No-laptop alternative (5 minutes)</h2>
+  <p>If you would rather not code live, run the demo as a vote. Show the backlog and have students rank the seven stories on paper. Show the sprint 1 snapshot, then let them re-rank. Count how many changed their order. Then show the sprint 2 snapshot. The number of changed rankings is the point.</p>
+
+  <div class="pager"><a href="resources.html">&larr; Resources</a><a href="assignment.html">Assignment &rarr;</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

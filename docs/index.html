@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agile thinking for AI product management</title>
+<meta name="description" content="A short course for data science students: what agile is, where it fits in building AI products, and whether it still matters when agents write the code.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <div class="hero">
+    <p class="eyebrow">Page 1 of 6 &middot; Start here</p>
+    <h1>Agile thinking for AI product management</h1>
+    <p class="lede">You know how to train a model. This module is about a different question: how do you decide what to build, in what order, and how do you find out quickly that you were wrong? Agile is the best-known answer to that question, and you can learn its core in an afternoon.</p>
+  </div>
+
+  <h2>Why a data scientist should care</h2>
+  <p>Picture a project you may already have lived. A stakeholder asks for a churn model. You spend ten weeks on data cleaning, features and tuning, and present a model with excellent accuracy. The stakeholder says, "This is great, but what we actually needed was to know which customers we can still save, by Friday of each week." Nothing was wrong with the model. The work was aimed at the wrong target, and nobody found out for ten weeks.</p>
+  <p><strong>Agile</strong> is a way of working that makes that kind of surprise small and early. Instead of one long build followed by one big reveal, you deliver a small working piece, show it to the person who needs it, learn from their reaction, and adjust the plan. Then you repeat.</p>
+
+  <div class="loop">
+    <div class="d"><b>Build a small piece</b><span>Something that works, not a document about it.</span></div>
+    <div class="v"><b>Show it to the customer</b><span>Their reaction is information you cannot get any other way.</span></div>
+    <div class="a"><b>Adjust the plan</b><span>Reorder what comes next using what you learned.</span></div>
+  </div>
+
+  <p>That loop is the whole idea. Everything else in agile, including the vocabulary of sprints, backlogs and stand-ups, is machinery for running the loop reliably with a team.</p>
+
+  <h2>Two questions this module adds</h2>
+  <p>Agile was written in 2001 for conventional software. You will be building AI products, often with AI agents writing much of the code. So this module asks two further questions.</p>
+  <ul>
+    <li><strong>What changes when the product is an AI system</strong> whose behaviour is probabilistic and whose limits are unknown until you test it?</li>
+    <li><strong>Does agile still matter when an agent can build a feature in minutes?</strong> Some practitioners say it is obsolete. Others say it matters more. You will read both sides and take a position.</li>
+  </ul>
+
+  <h2>The six pages</h2>
+  <div class="grid two">
+    <a class="card" href="index.html"><span class="num">1 &middot; YOU ARE HERE</span><h3>Start</h3><p>Why this matters and how to use the module.</p></a>
+    <a class="card" href="basics.html"><span class="num">2 &middot; 10 MIN</span><h3>Agile basics</h3><p>Waterfall, the Manifesto, Scrum, Kanban, user stories and the minimum viable product.</p></a>
+    <a class="card" href="product-loop.html"><span class="num">3 &middot; 8 MIN</span><h3>The product loop</h3><p>Where agile sits in a customer-focused lifecycle: discovery, validation, delivery.</p></a>
+    <a class="card" href="ai-products.html"><span class="num">4 &middot; 8 MIN</span><h3>Agile for AI products</h3><p>Evals as acceptance tests, experiments as backlog items, autonomy earned in steps.</p></a>
+    <a class="card" href="agentic.html"><span class="num">5 &middot; 9 MIN</span><h3>The agentic debate</h3><p>The case that agile matters less when agents code, and the case that it matters more.</p></a>
+    <a class="card" href="resources.html"><span class="num">6 &middot; REFERENCE</span><h3>Readings and videos</h3><p>The best free sources, each with its length and why it is worth your time.</p></a>
+  </div>
+
+  <h2>Then do something with it</h2>
+  <div class="grid three">
+    <a class="card" href="demo.html"><span class="num">IN CLASS</span><h3>Demo</h3><p>Two sprints in ten minutes, with the class as the customer.</p></a>
+    <a class="card" href="assignment.html"><span class="num">3 TO 4 HOURS</span><h3>Assignment</h3><p>Run three sprints with Claude Code as your development team.</p></a>
+    <a class="card" href="tutor.html"><span class="num">30 MIN</span><h3>AI tutor</h3><p>A prompt that turns an AI into a coach on a realistic case.</p></a>
+  </div>
+
+  <h2>If you have only 30 minutes</h2>
+  <ol>
+    <li>Read the <a href="https://agilemanifesto.org/">Agile Manifesto</a>. It is four sentences. (1 minute)</li>
+    <li>Watch Henrik Kniberg's <a href="https://www.youtube.com/watch?v=502ILHjX9EE">Agile Product Ownership in a Nutshell</a>. It is a one-day course compressed into an animated drawing. (16 minutes)</li>
+    <li>Read <a href="basics.html">Agile basics</a> on this site. (10 minutes)</li>
+  </ol>
+  <p>The class quiz is drawn from steps 1 and 2.</p>
+
+  <h2>What you should be able to do afterwards</h2>
+  <ul>
+    <li>Explain, to someone who has never heard of it, what agile is and what problem it solves.</li>
+    <li>Write a user story with acceptance criteria, order a backlog, and choose a first small slice to build.</li>
+    <li>Place agile inside a larger product lifecycle that begins with understanding the customer.</li>
+    <li>Turn a requirement for an AI system into evaluation cases with a pass threshold.</li>
+    <li>Argue both sides of whether agile still matters when agents write code, with sources.</li>
+  </ul>
+
+  <div class="pager"><span></span><a href="basics.html">Agile basics &rarr;</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
